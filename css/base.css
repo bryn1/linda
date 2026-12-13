@@ -120,7 +120,7 @@ a:hover { text-decoration-color: var(--vermilion-dark); color: var(--ink-djup); 
   text-decoration: none;
   transition: top 120ms var(--ease-ut);
 }
-.skip:focus { top: 10px; }
+.skip:focus { top: 10px; box-shadow: 0 0 0 3px var(--paper); }
 
 /* ---- layout primitives ---- */
 
