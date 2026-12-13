@@ -1,0 +1,13 @@
+{
+  "_comment": ["vm106 hosting config -- strict JSON, no yaml. Schema owner: agent-town infra/vm106/repo-visibility-hosting/reconcile.py.",
+    "Static site: serves files, binds NO port (PORT rule is service-only).",
+    "URL: sibbamala.com/linda (name verified free 2026-12-13: 404 before publish; MC 13405).",
+    "cachebust:all per the anny precedent (MC 10024.1: CF byte-injection trips the byte-match rollback latch without it)."],
+  "name": "linda",
+  "type": "static",
+  "root": "apps/linda",
+  "title": "Linda Sjunnesson — Kollage i akryl & aquarell · Johannishus, Karlskrona",
+  "description": "Berättelser i kollageform — aquarell och akryl i lager, målade i Johannishus utanför Karlskrona. Originalverk köps direkt av konstnären; pris lämnas efter kontakt på 070-962 73 34 eller linda.sjunnesson@gmail.com.",
+  "tags": ["konst", "kollage", "karlskrona", "akvarell"],
+  "mirror": { "cachebust": "all" }
+}
